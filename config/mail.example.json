@@ -1,0 +1,8 @@
+{
+  "host": "smtp.yandex.ru",
+  "port": 465,
+  "secure": true,
+  "user": "your-login@yandex.ru",
+  "pass": "app-password",
+  "from": "Ардуино-класс <your-login@yandex.ru>"
+}
